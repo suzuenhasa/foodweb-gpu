@@ -16,11 +16,10 @@ In theoretical ecology (May 1972; Rohr, Saavedra & Bascompte 2014; Saavedra et a
 
 ## Discovery on a Real Chilean Andes Pollination Web (`Web of Life M_PL_001`)
 Tested on the empirical **Web of Life `M_PL_001`** Chilean Andes alpine plant–pollinator network (`S = 30` core species, `80` empirical interaction links):
-- **Exhaustive Multi-Species Extinction Scan:** Evaluated **ALL `4,526` sub-webs** (full web + `30` single + `435` double + `4,060` triple extinctions) × `4,096` exact FP64 30D Genz-1992 orthant integrals = **`18.54 million` high-dimensional integrals in `0.734 s`** (`25.3M` integrals/s).
-- **Speedup vs. Compiled C++17 `-O3` CPU Oracle:** **`37.6×`** vs. 1-thread CPU, **`10.7×`** vs. 8-thread OpenMP CPU.
-- **Exact Parity & Verification:**
-  - Analytic 2D orthant check ($\rho = 0.6$): `err = 1.44e-4`.
-  - Exact-seed FP64 GPU vs. CPU oracle: **`max_abs_diff = 3.33e-16`** (16-digit IEEE-754 machine epsilon).
+- **Exhaustive Multi-Species Extinction Scan (`--precision fp64` vs `--precision hilo`):**
+  - **`--precision fp64` (default):** Evaluated **ALL `4,526` sub-webs** × `4,096` exact 30D Genz-1992 integrals = **`18.54M` integrals in `0.753 s`** (`24.6M/s`, **`39.0×`** vs 1T / **`12.0×`** vs 8T OMP, exact-seed parity **`3.33e-16`**).
+  - **`--precision hilo` (0 `.f64` PTX ops, Cody-1969 `ds_erfc` + Acklam `ds_norm_inv`):** **`0.527 s`** (`35.2M/s`, **`1.43×` faster than FP64**, **`62.7×`** vs 1T / **`17.2×`** vs 8T OMP, exact-seed parity **`3.54e-09`**).
+- **Exact Analytic 2D Verification ($\rho = 0.6$):** `err = 1.44e-4`.
 - **Hidden Non-Additive Synergistic Extinctions Found:** Single-species removal flags obvious high-degree hubs (*Senecio bustillosianus*, `deg = 12`; *Scaeva melanostoma*, `deg = 9`), whereas the exhaustive multi-species scan uncovers non-additive **synergistic collapses** where removing species together destroys far more feasibility volume than the sum of their individual losses:
   - Top double-extinction synergy: **`Diptera sp2 + Megachile sp1`** (`Synergy Δω = -0.00618`)
   - Top triple-extinction synergy: **`Stachys albi + Diptera sp2 + Megachile sp1`** (`Synergy Δω = -0.00745`)
@@ -28,7 +27,8 @@ Tested on the empirical **Web of Life `M_PL_001`** Chilean Andes alpine plant–
 ## Build & Run
 ```bash
 make
-python3 run_foodweb_gpu.py   # Fetches live Web of Life M_PL_001 & runs full 4,526-subweb GPU scan
+python3 run_foodweb_gpu.py                       # Fetches live Web of Life M_PL_001 & runs full 4,526-subweb scan
+./foodweb_gpu andes_in.bin out.bin --precision hilo  # FP32 Hi-Lo Double-Single (0 .f64 ops, ~1.43x faster on RTX!)
 ```
 
 ## References & License
