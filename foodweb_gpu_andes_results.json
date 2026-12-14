@@ -1,0 +1,363 @@
+{
+  "network": "Web of Life M_PL_001 (Arroyo 1982 Chilean Andes Alpine Pollination Web)",
+  "S_species": 30,
+  "n_empirical_links": 80,
+  "n_subwebs_evaluated": 4526,
+  "n_mc_per_web": 4096,
+  "total_orthant_integrals_M": 18.54,
+  "gpu_sec": 0.7337,
+  "integrals_per_sec_M": 25.27,
+  "cpu_1t_est_sec": 27.62,
+  "speedup_vs_1t_cpp": 37.6,
+  "cpu_8t_est_sec": 7.87,
+  "speedup_vs_8t_cpp": 10.7,
+  "fp64_max_abs_diff": 3.33e-16,
+  "intact_omega": 0.33913,
+  "intact_log10_Omega": -14.09,
+  "top_single_keystones": [
+    {
+      "species": "Senecio bustillosianus",
+      "deg": 12,
+      "delta_omega": -0.00917
+    },
+    {
+      "species": "Scaeva melanostoma",
+      "deg": 9,
+      "delta_omega": -0.00315
+    },
+    {
+      "species": "Senecio erucaeformis",
+      "deg": 8,
+      "delta_omega": -0.00276
+    },
+    {
+      "species": "Megachile semirufa",
+      "deg": 8,
+      "delta_omega": -0.00217
+    },
+    {
+      "species": "Centris cineraria",
+      "deg": 6,
+      "delta_omega": -0.00212
+    },
+    {
+      "species": "Astragalus curvicaulis",
+      "deg": 5,
+      "delta_omega": -0.00135
+    },
+    {
+      "species": "Phacelia secunda",
+      "deg": 10,
+      "delta_omega": -0.00113
+    },
+    {
+      "species": "Caenohalictus sp1 M_PL_001",
+      "deg": 6,
+      "delta_omega": -0.00078
+    }
+  ],
+  "top_synergistic_doubles": [
+    {
+      "species": [
+        "Diptera sp2 M_PL_001",
+        "Megachile sp1 M_PL_001"
+      ],
+      "degrees": [
+        5,
+        7
+      ],
+      "omega": 0.34225,
+      "delta_omega": 0.00312,
+      "expected_additive": 0.0093,
+      "synergy_collapse": -0.00618
+    },
+    {
+      "species": [
+        "Stachys albi",
+        "Diptera sp2 M_PL_001"
+      ],
+      "degrees": [
+        7,
+        5
+      ],
+      "omega": 0.34263,
+      "delta_omega": 0.0035,
+      "expected_additive": 0.00903,
+      "synergy_collapse": -0.00553
+    },
+    {
+      "species": [
+        "Megachile sp1 M_PL_001",
+        "Villa sp1 M_PL_001"
+      ],
+      "degrees": [
+        7,
+        4
+      ],
+      "omega": 0.34128,
+      "delta_omega": 0.00214,
+      "expected_additive": 0.00724,
+      "synergy_collapse": -0.0051
+    },
+    {
+      "species": [
+        "Adesmia conferta",
+        "Megachile sp1 M_PL_001"
+      ],
+      "degrees": [
+        5,
+        7
+      ],
+      "omega": 0.34337,
+      "delta_omega": 0.00424,
+      "expected_additive": 0.00855,
+      "synergy_collapse": -0.00431
+    },
+    {
+      "species": [
+        "Stachys albi",
+        "Megachile sp1 M_PL_001"
+      ],
+      "degrees": [
+        7,
+        7
+      ],
+      "omega": 0.34286,
+      "delta_omega": 0.00372,
+      "expected_additive": 0.00785,
+      "synergy_collapse": -0.00413
+    },
+    {
+      "species": [
+        "Megachile sp1 M_PL_001",
+        "Megachile sp2 M_PL_001"
+      ],
+      "degrees": [
+        7,
+        5
+      ],
+      "omega": 0.34488,
+      "delta_omega": 0.00574,
+      "expected_additive": 0.00945,
+      "synergy_collapse": -0.00371
+    },
+    {
+      "species": [
+        "Stachys albi",
+        "Hymenoptera sp1 M_PL_001"
+      ],
+      "degrees": [
+        7,
+        5
+      ],
+      "omega": 0.34141,
+      "delta_omega": 0.00228,
+      "expected_additive": 0.00578,
+      "synergy_collapse": -0.0035
+    },
+    {
+      "species": [
+        "Diptera sp2 M_PL_001",
+        "Megachile sp2 M_PL_001"
+      ],
+      "degrees": [
+        5,
+        5
+      ],
+      "omega": 0.3464,
+      "delta_omega": 0.00727,
+      "expected_additive": 0.01063,
+      "synergy_collapse": -0.00336
+    },
+    {
+      "species": [
+        "Megachile sp1 M_PL_001",
+        "Anthidium chilensis"
+      ],
+      "degrees": [
+        7,
+        5
+      ],
+      "omega": 0.34067,
+      "delta_omega": 0.00153,
+      "expected_additive": 0.00464,
+      "synergy_collapse": -0.00311
+    },
+    {
+      "species": [
+        "Adesmia conferta",
+        "Megachile sp2 M_PL_001"
+      ],
+      "degrees": [
+        5,
+        5
+      ],
+      "omega": 0.34593,
+      "delta_omega": 0.00679,
+      "expected_additive": 0.00988,
+      "synergy_collapse": -0.00308
+    }
+  ],
+  "top_synergistic_triples": [
+    {
+      "species": [
+        "Stachys albi",
+        "Diptera sp2 M_PL_001",
+        "Megachile sp1 M_PL_001"
+      ],
+      "degrees": [
+        7,
+        5,
+        7
+      ],
+      "omega": 0.34478,
+      "delta_omega": 0.00564,
+      "expected_additive": 0.01309,
+      "synergy_collapse": -0.00745
+    },
+    {
+      "species": [
+        "Diptera sp2 M_PL_001",
+        "Megachile sp1 M_PL_001",
+        "Megachile sp2 M_PL_001"
+      ],
+      "degrees": [
+        5,
+        7,
+        5
+      ],
+      "omega": 0.34647,
+      "delta_omega": 0.00733,
+      "expected_additive": 0.01469,
+      "synergy_collapse": -0.00736
+    },
+    {
+      "species": [
+        "Adesmia conferta",
+        "Megachile sp1 M_PL_001",
+        "Panur sp1 M_PL_001"
+      ],
+      "degrees": [
+        5,
+        7,
+        4
+      ],
+      "omega": 0.34567,
+      "delta_omega": 0.00654,
+      "expected_additive": 0.01343,
+      "synergy_collapse": -0.0069
+    },
+    {
+      "species": [
+        "Scaeva melanostoma",
+        "Megachile sp1 M_PL_001",
+        "Megachile sp2 M_PL_001"
+      ],
+      "degrees": [
+        9,
+        7,
+        5
+      ],
+      "omega": 0.33932,
+      "delta_omega": 0.00019,
+      "expected_additive": 0.0063,
+      "synergy_collapse": -0.00611
+    },
+    {
+      "species": [
+        "Phacelia secunda",
+        "Stachys albi",
+        "Adesmia conferta"
+      ],
+      "degrees": [
+        10,
+        7,
+        5
+      ],
+      "omega": 0.34032,
+      "delta_omega": 0.00119,
+      "expected_additive": 0.00715,
+      "synergy_collapse": -0.00596
+    },
+    {
+      "species": [
+        "Megachile sp1 M_PL_001",
+        "Megachile sp2 M_PL_001",
+        "Panur sp1 M_PL_001"
+      ],
+      "degrees": [
+        7,
+        5,
+        4
+      ],
+      "omega": 0.34752,
+      "delta_omega": 0.00839,
+      "expected_additive": 0.01434,
+      "synergy_collapse": -0.00595
+    },
+    {
+      "species": [
+        "Diptera sp2 M_PL_001",
+        "Megachile sp2 M_PL_001",
+        "Panur sp1 M_PL_001"
+      ],
+      "degrees": [
+        5,
+        5,
+        4
+      ],
+      "omega": 0.34897,
+      "delta_omega": 0.00984,
+      "expected_additive": 0.01552,
+      "synergy_collapse": -0.00568
+    },
+    {
+      "species": [
+        "Chaetanthera euphrasioides",
+        "Megachile sp1 M_PL_001",
+        "Megachile sp2 M_PL_001"
+      ],
+      "degrees": [
+        3,
+        7,
+        5
+      ],
+      "omega": 0.34901,
+      "delta_omega": 0.00987,
+      "expected_additive": 0.01551,
+      "synergy_collapse": -0.00564
+    },
+    {
+      "species": [
+        "Phacelia secunda",
+        "Stachys albi",
+        "Diptera sp2 M_PL_001"
+      ],
+      "degrees": [
+        10,
+        7,
+        5
+      ],
+      "omega": 0.3415,
+      "delta_omega": 0.00236,
+      "expected_additive": 0.0079,
+      "synergy_collapse": -0.00553
+    },
+    {
+      "species": [
+        "Senecio francisci",
+        "Megachile sp1 M_PL_001",
+        "Megachile sp2 M_PL_001"
+      ],
+      "degrees": [
+        3,
+        7,
+        5
+      ],
+      "omega": 0.3477,
+      "delta_omega": 0.00856,
+      "expected_additive": 0.01409,
+      "synergy_collapse": -0.00553
+    }
+  ]
+}
