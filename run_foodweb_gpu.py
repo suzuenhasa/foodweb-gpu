@@ -4,7 +4,7 @@
 Exhaustively evaluates ALL single (30), ALL double (435), and ALL triple (4,060) simultaneous species
 extinctions (4,526 sub-communities x 4,096 exact Genz-1992 FP64 orthant integrals = 18.54M integrals)
 to discover hidden SYNERGISTIC multi-species extinction tipping points!"""
-import json, os, struct, subprocess, urllib.request
+import json, os, struct, subprocess, sys, urllib.request
 import numpy as np
 
 BIN = "/home/suzunik/foodweb-gpu/foodweb_gpu"
@@ -83,7 +83,7 @@ def main():
         f.write(A.astype(np.float64).tobytes())
         f.write(np.array(masks, dtype=np.uint64).tobytes())
 
-    p = subprocess.run([BIN, in_bin, out_bin], capture_output=True, text=True, check=True)
+    p = subprocess.run([BIN, in_bin, out_bin] + sys.argv[1:], capture_output=True, text=True, check=True)
     print(p.stdout.strip())
 
     raw_out = np.fromfile(out_bin, dtype=np.float64)
